@@ -333,7 +333,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
   .pillars { grid-template-columns: 1fr; }
   .bento { grid-template-columns: 1fr 1fr; }
-  .bento-card.wide { grid-column: span 2; }
+  .bento-card.wide, .bento-card.last { grid-column: span 2; }
 }
 @media (max-width: 560px) {
   .hero-tagline { font-size: 1rem; }
@@ -345,7 +345,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .metrics { grid-template-columns: 1fr 1fr 1fr; gap: 8px; }
   .metrics strong { font-size: 1.05rem; }
   .bento { grid-template-columns: 1fr; }
-  .bento-card.wide { grid-column: auto; }
+  .bento-card.wide, .bento-card.last { grid-column: auto; }
   .form-row { grid-template-columns: 1fr; }
   .contact-form { padding: 22px; }
   .channel { grid-template-columns: 70px 1fr auto; font-size: .9rem; }
