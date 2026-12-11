@@ -1,0 +1,703 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self' 'unsafe-inline' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; img-src 'self' data:; connect-src https://formspree.io; form-action 'self' https://formspree.io; base-uri 'self'; object-src 'none'; frame-src 'none'; upgrade-insecure-requests" />
+  <meta name="referrer" content="strict-origin-when-cross-origin" />
+  <noscript><style>.loader{display:none!important}.reveal{opacity:1!important;transform:none!important}</style></noscript>
+  <title>Abhinay Vummenthala</title>
+  <meta name="description" content="Abhinay Vummenthala — AI/ML engineer and Data Scientist building LLM pipelines, deep learning models, causal analyses and rigorous evaluation benchmarks." />
+  <link rel="canonical" href="https://abhinayv10.github.io/" />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://abhinayv10.github.io/" />
+  <meta property="og:title" content="Abhinay Vummenthala · AI/ML &amp; Data Science" />
+  <meta property="og:description" content="AI/ML engineer and Data Scientist: production LLM pipelines, deep learning, causal analytics, and systems proven on real data." />
+  <meta property="og:image" content="https://abhinayv10.github.io/og.png" />
+  <meta property="og:image:width" content="1200" />
+  <meta property="og:image:height" content="630" />
+  <meta property="og:image:alt" content="Abhinay Vummenthala, AI/ML Engineer and Data Scientist, abhinayv10.github.io" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:image" content="https://abhinayv10.github.io/og.png" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=IBM+Plex+Sans:ital,wght@0,300;0,400;0,500;0,600;1,400&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23050505'/><text x='50%' y='56%' dominant-baseline='middle' text-anchor='middle' font-family='monospace' font-size='30' font-weight='700' fill='%23d9ad5f'>AV</text></svg>" />
+</head>
+<body>
+
+  <!-- Loader -->
+  <div class="loader" id="loader" aria-hidden="true">
+    <div class="loader-inner">
+      <div class="loader-brand">AV<span class="gold">.</span></div>
+      <div class="loader-bar"><span id="loaderFill"></span></div>
+      <div class="loader-meta"><span>initialising pipeline</span><span id="loaderPct">0%</span></div>
+    </div>
+  </div>
+
+  <div class="scroll-progress" id="scrollProgress"></div>
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-dot" id="cursorDot"></div>
+
+  <!-- Header -->
+  <header class="site-header" id="header">
+    <div class="container header-row">
+      <a href="#top" class="logo">AV<span class="gold">.</span></a>
+      <nav class="nav" aria-label="Primary">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#work" class="nav-link">Work</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+      <div class="header-time mono"><span class="pulse-dot"></span><span>Bengaluru</span> <span id="clock">--:--</span> IST</div>
+      <button class="menu-toggle" id="menuToggle" aria-label="Open menu" aria-expanded="false"><span></span><span></span></button>
+    </div>
+  </header>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <nav>
+      <a href="#about">About</a>
+      <a href="#work">Work</a>
+      <a href="#experience">Experience</a>
+      <a href="#skills">Skills</a>
+      <a href="#contact">Contact</a>
+    </nav>
+    <div class="mobile-menu-foot mono">abhinayrv.15@gmail.com</div>
+  </div>
+
+  <main id="top">
+
+    <!-- Hero -->
+    <section class="hero">
+      <div class="grid-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow mono reveal"><span class="pulse-dot"></span> Open to AI / ML &amp; Data Science roles</p>
+          <h1 class="hero-title reveal">
+            Abhinay<br />
+            <span class="hollow">Vummenthala</span>
+          </h1>
+          <p class="hero-role mono reveal">I build <span class="gold" id="typed">LLM pipelines</span><span class="caret">_</span></p>
+          <p class="hero-tagline hero-lead reveal">
+            AI/ML engineer and Data Scientist. I take a question from raw data to a working model and a clear answer,
+            with pipelines, statistical evaluation and dashboards. I pair LLMs with deterministic checks, so their output is reliable, explainable and measurable.
+          </p>
+          <p class="hero-tagline hero-ai reveal">
+            At this point in software development, not using AI means leaving productivity on the table. I build with AI coding agents
+            to move faster, and I stay accountable for everything they write: I scope the work before the agent starts, understand and
+            review every change, gate it behind tests, and treat security and privacy as non-negotiable. AI speed is only worth it when
+            someone who understands the system is steering.
+          </p>
+          <div class="hero-actions reveal">
+            <a href="#work" class="btn btn-primary">View work <span class="arrow">→</span></a>
+            <a href="resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Résumé ↗</a>
+          </div>
+          <div class="hero-stats reveal">
+            <div><strong>9</strong><span>systems built</span></div>
+            <div><strong>AWS</strong><span>production deploy</span></div>
+            <div><strong>590+</strong><span>automated tests</span></div>
+          </div>
+        </div>
+
+        <!-- Live pipeline visual -->
+        <div class="hero-visual reveal">
+          <div class="terminal">
+            <div class="terminal-bar">
+              <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+              <span class="terminal-title mono">vaartham / pipeline.run</span>
+            </div>
+            <div class="terminal-body mono" id="terminal">
+              <!-- filled by script.js -->
+            </div>
+            <div class="pipeline">
+              <div class="stage" data-i="0"><span>01</span>Collect</div>
+              <div class="stage" data-i="1"><span>02</span>Filter</div>
+              <div class="stage" data-i="2"><span>03</span>LLM tag</div>
+              <div class="stage" data-i="3"><span>04</span>Review</div>
+              <div class="stage" data-i="4"><span>05</span>Publish</div>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a href="#about" class="scroll-cue mono" aria-label="Scroll to about">scroll <span>↓</span></a>
+    </section>
+
+    <!-- About -->
+    <section class="section" id="about">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num mono">01</span>
+          <h2 class="section-title">About</h2>
+          <span class="section-line"></span>
+        </div>
+        <div class="about-grid">
+          <div class="about-lead reveal">
+            <p class="lead">
+              I build AI systems, then <span class="gold">prove they work</span>.
+            </p>
+          </div>
+          <div class="about-body reveal">
+            <p>
+              I'm a Computer Science &amp; Engineering student at Manipal Institute of Technology, Bengaluru, building
+              AI/ML and Data Science systems: LLM pipelines, deep learning models, causal analytics and document intelligence tools
+              that turn messy, unstructured data into decisions people can act on.
+            </p>
+            <p>
+              As an AI/ML intern at Next Skills 360, I proposed and shipped <strong>Vaartham</strong>, a bilingual
+              English–Telugu news and opportunities platform that brings students back to the learning apps after a course ends.
+              I owned the data and AI pipeline end to end, from ingestion and LLM classification to human review and delivery on AWS.
+            </p>
+            <p>
+              I hold every system to a measurable bar: benchmarks with known answers, tests on data the model has never seen,
+              and real recorded traffic rather than simulation alone. That rigour is how I found and fixed a sim-to-real gap in a
+              traffic-signal advisory, and how my regulatory analyzer came to catch 424 of 425 planted changes on circulars it had never seen.
+            </p>
+          </div>
+        </div>
+
+        <div class="pillars">
+          <article class="pillar reveal">
+            <span class="pillar-num mono">/ 01</span>
+            <h3>Proven, not assumed</h3>
+            <p>Results come with baselines, held-out tests and confidence intervals, not demo screenshots. The key ones are pre-registered and re-runnable from the repo.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar-num mono">/ 02</span>
+            <h3>Reliable LLMs</h3>
+            <p>LLMs take on the hard, ambiguous work, backed by rules, numeric checks and a fallback at every step, so the output can be trusted and explained.</p>
+          </article>
+          <article class="pillar reveal">
+            <span class="pillar-num mono">/ 03</span>
+            <h3>Built to operate</h3>
+            <p>Safety gates, human review, RBAC, telemetry, cost tracking and rollback, designed in from day one. Software someone else can run, trust and hand over.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Work -->
+    <section class="section" id="work">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num mono">02</span>
+          <h2 class="section-title">Selected work</h2>
+          <span class="section-line"></span>
+        </div>
+
+        <div class="filters reveal" role="tablist" aria-label="Filter projects">
+          <button class="filter active" data-filter="all">All</button>
+          <button class="filter" data-filter="llm">LLM / NLP</button>
+          <button class="filter" data-filter="ml">ML / DL</button>
+          <button class="filter" data-filter="data">Data</button>
+          <button class="filter" data-filter="sim">Simulation</button>
+          <button class="filter" data-filter="apps">Web apps</button>
+        </div>
+
+        <div class="projects" id="projects">
+
+          <!-- Project 1 -->
+          <article class="project reveal" data-tags="llm data">
+            <div class="project-main">
+              <div class="project-meta mono"><span class="project-num">01</span><span class="badge badge-live">● In production · Internship</span></div>
+              <h3 class="project-title">Vaartham</h3>
+              <p class="project-sub">Bilingual micro-news &amp; opportunities platform for Next Skills 360</p>
+              <p class="project-text">
+                Students had little reason to return after completing a course. Vaartham is a daily engagement hook with
+                short English–Telugu news cards for passive vocabulary practice, plus a feed of scholarships, internships and
+                government schemes that rural families may otherwise never hear about. A shared, tagged content repository
+                serves several NS360 apps, each pulling its own slice through a documented API.
+              </p>
+              <ul class="highlights">
+                <li>Designed and built the full data and AI pipeline: RSS + Playwright ingestion, no-discard filtering, Claude Haiku 4.5 (Bedrock) classification and native bilingual generation at A1/A2/B1 reading levels.</li>
+                <li>Engineered a child-safety layer: an age-bucket signal instead of a brittle keyword blocklist, a safe 18+ default for anything unclassified, and human review of every card before it reaches a child.</li>
+                <li>Built the operations layer: FastAPI admin portal with server-side page-level RBAC, live-editable scheduling and filters, per-app API keys, and token/cost and funnel telemetry.</li>
+                <li>Architected config-driven seams for storage (SQLite → DynamoDB + S3), LLM provider (mock → Bedrock) and the serving contract, and shipped it to AWS EC2 with a watchdog and documented rollback.</li>
+              </ul>
+              <div class="tags">
+                <span>Python</span><span>FastAPI</span><span>AWS Bedrock</span><span>Claude Haiku 4.5</span><span>EC2</span><span>SQLite</span><span>Firestore</span><span>Playwright</span><span>RapidFuzz</span>
+              </div>
+            </div>
+            <aside class="tech-card">
+              <div class="tech-card-head mono"><span>architecture</span><span class="gold">5 stages</span></div>
+              <ol class="arch">
+                <li><b>Collect</b>RSS feeds and scrapers, hash + fuzzy dedup, quarantine for bad batches</li>
+                <li><b>Filter</b>recency, per-source caps, opinion routing; everything archived with a reason</li>
+                <li><b>Enrich</b>one LLM call per article: category, age bucket, type, rationale</li>
+                <li><b>Review</b>edit, retag, approve or reject; publish and recall</li>
+                <li><b>Deliver</b>GET /api/cards with per-app keys and saved channel queries</li>
+              </ol>
+              <div class="metrics">
+                <div><strong>100s</strong><span>human-reviewed cards served</span></div>
+                <div><strong>100%</strong><span>of cards human-reviewed before a child sees them</span></div>
+                <div><strong>~$0.03</strong><span>LLM spend per month on Bedrock (Haiku 4.5)</span></div>
+              </div>
+            </aside>
+          </article>
+
+          <!-- Project 2 -->
+          <article class="project reverse reveal" data-tags="ml data sim">
+            <div class="project-main">
+              <div class="project-meta mono"><span class="project-num">02</span><span class="badge">Deep learning · Pedestrian forecasting</span></div>
+              <h3 class="project-title">Multi-Agent Trajectory Prediction</h3>
+              <p class="project-sub">Multimodal pedestrian forecasting, from model design to a robot-safety benchmark</p>
+              <p class="project-text">
+                From 3.2 seconds of observed motion, the model predicts six plausible 4.8-second futures for every pedestrian in the scene,
+                combining temporal, social and map context. I evaluated it to research standard: leave-one-scene-out on ETH/UCY, nuScenes-mini,
+                3 seeds per configuration, a full component ablation, and a closed-loop delivery-robot simulation on a real recorded pavement.
+              </p>
+              <ul class="highlights">
+                <li>Built a hybrid architecture end to end: Transformer history encoder, Graph Attention social layer, map cross-attention, TNT-style goal prediction, a CVAE and an autoregressive GRU decoder, with 20 candidates ranked by a learned scorer. Inference takes 7.8 ms per scene on a laptop CPU.</li>
+                <li>Audited the data pipeline and fixed four issues that were silently skewing results: misstated timing (2 Hz keyframes, not 4 Hz), unfiltered agent types, validation leakage and an all-zero map input. Also fixed bugs in the decoder, ranker and goal candidates, and rewrote the attention code for about 35× faster training.</li>
+                <li>Diagnosed the candidate selector with a validation study and replaced it with one candidate per goal, cutting minFDE@6 by 8% (0.87 m → 0.80 m) without retraining. Benchmarked against constant-velocity and LSTM baselines (0.76 m) to show exactly where the added structure pays off.</li>
+                <li>Built a closed-loop robot-safety benchmark: 224 trips per predictor, block-bootstrap confidence intervals and conformal safety margins. Prediction cut pedestrian contacts from 54% of trips to 14%, and the learned models also reduced close passes.</li>
+              </ul>
+              <div class="tags">
+                <span>PyTorch</span><span>Transformer</span><span>GAT</span><span>CVAE</span><span>GRU</span><span>ETH/UCY</span><span>nuScenes</span><span>Conformal prediction</span><span>pytest</span>
+              </div>
+              <a class="project-link mono" href="https://github.com/abhinayv10/multi-agent-trajectory-prediction" target="_blank" rel="noopener">View code on GitHub <span class="arrow">↗</span></a>
+            </div>
+            <aside class="tech-card">
+              <div class="tech-card-head mono"><span>model flow</span><span class="gold">K = 6</span></div>
+              <ol class="arch">
+                <li><b>Encode</b>Transformer over 8 steps (3.2 s) of (x, y, vx, vy)</li>
+                <li><b>Socialise</b>GAT over the agent graph</li>
+                <li><b>Map</b>cross-attention to lane polylines, where a map exists</li>
+                <li><b>Sample</b>goals × CVAE latents → GRU decoder</li>
+                <li><b>Select</b>20 candidates → 6 trajectories</li>
+              </ol>
+              <div class="metrics">
+                <div><strong>54% → 14%</strong><span>robot trips with a pedestrian contact, with prediction</span></div>
+                <div><strong>35×</strong><span>faster training after rewriting the attention code</span></div>
+                <div><strong>7.8 ms</strong><span>per scene on a laptop CPU, real time</span></div>
+              </div>
+            </aside>
+          </article>
+
+          <!-- Project 3 -->
+          <article class="project reveal" data-tags="llm">
+            <div class="project-main">
+              <div class="project-meta mono"><span class="project-num">03</span><span class="badge">NLP · Hybrid AI</span></div>
+              <h3 class="project-title">Financial News Contradiction Analyzer</h3>
+              <p class="project-sub">Where do two credible sources disagree, and by how much?</p>
+              <p class="project-text">
+                Analysts and compliance teams often get two reports on the same financial event with different numbers, dates or quotes.
+                The tool extracts structured claims from article URLs or PDFs, aligns them, and produces an explainable report of where they agree, conflict, or can't be verified.
+              </p>
+              <ul class="highlights">
+                <li>Built LLM-driven structured claim extraction (entity, value, date, type, source quote) with a heuristic fallback and a disk-cached, OpenAI-compatible client that runs on hosted or local (Ollama) models.</li>
+                <li>Designed hybrid detection: unit-normalised numeric and date checks with tolerance thresholds settle clear-cut cases deterministically, and the LLM is called only for what the rules can't resolve.</li>
+                <li>Built a synthetic stress-test harness that plants scripted edits in real articles (changed figures, flipped directions, negated quotes, harmless rewrites) so the correct label is known by construction. The rules engine alone reaches 0.83 conflict F1 at 0.90 precision, against 0.65 for a diff baseline, with zero false alarms on unedited text and no LLM cost. The harness also surfaced a parsing gap ("per cent"), which I fixed.</li>
+                <li>Building a hand-labelled benchmark for real-world accuracy: span-level claim pairs, a second annotator for Cohen's kappa, a fixed dev/test split, and a blind labelling tool that never shows the analyzer's output.</li>
+                <li>Streamlit dashboard with side-by-side claims, confidence scores and an overall alignment score, exporting to JSON and ReportLab PDF.</li>
+              </ul>
+              <div class="tags">
+                <span>Python</span><span>Streamlit</span><span>OpenAI API</span><span>Ollama</span><span>newspaper3k</span><span>pdfplumber</span><span>RapidFuzz</span><span>ReportLab</span><span>pytest</span>
+              </div>
+              <a class="project-link mono" href="https://github.com/abhinayv10/news-contradiction-analyzer" target="_blank" rel="noopener">View code on GitHub <span class="arrow">↗</span></a>
+            </div>
+            <aside class="tech-card">
+              <div class="tech-card-head mono"><span>pipeline</span><span class="gold">rules → LLM</span></div>
+              <ol class="arch">
+                <li><b>Ingest</b>URLs via newspaper3k, PDFs via pdfplumber</li>
+                <li><b>Extract</b>structured claims with source quotes</li>
+                <li><b>Align</b>RapidFuzz + optional embeddings</li>
+                <li><b>Classify</b>agree / conflict / unverifiable</li>
+                <li><b>Report</b>alignment score, JSON + PDF</li>
+              </ol>
+              <div class="metrics">
+                <div><strong>0.83</strong><span>conflict F1 from rules alone, diff baseline 0.65</span></div>
+                <div><strong>0</strong><span>false alarms on unedited text</span></div>
+                <div><strong>15 ms</strong><span>per article pair, no LLM calls needed</span></div>
+              </div>
+            </aside>
+          </article>
+
+          <!-- Project 4 -->
+          <article class="project reverse reveal" data-tags="llm">
+            <div class="project-main">
+              <div class="project-meta mono"><span class="project-num">04</span><span class="badge">Document intelligence · Offline-first</span></div>
+              <h3 class="project-title">Regulatory Change Impact Analyzer</h3>
+              <p class="project-sub">Clause-level diffs and compliance briefs for RBI / SEBI circulars</p>
+              <p class="project-text">
+                When a circular is revised, compliance teams need to know exactly what changed: which thresholds, which deadlines, who is affected, and what to do.
+                I built a seven-layer deterministic pipeline that does the analysis, with a local LLM writing the plain-English summary and a rule engine as an automatic fallback.
+              </p>
+              <ul class="highlights">
+                <li>Built hierarchical clause segmentation that preserves parent–child structure, and clause alignment with RapidFuzz or TF-IDF scoring and greedy or Hungarian matching.</li>
+                <li>Built a difference engine that pinpoints word-level edits, numeric changes (including ₹ amounts with digit grouping), effective dates, tightened deadlines and the readability delta.</li>
+                <li>Created a planted-edit benchmark on 31 real RBI/SEBI circulars collected with my own scrapers. It plants changed numbers and dates, "shall" → "may", and added, deleted or moved clauses, then scores the analyzer against the edit log. It exposed two alignment bugs; after I fixed them, the analyzer caught 424 of 425 planted changes on 13 unseen circulars, with 2 false alarms and no harmless edits flagged.</li>
+                <li>Constrained the LLM with strict JSON-schema prompting to Ollama (Llama 3), with implication templates (threshold tightening, deadline compression…) that keep it fully functional offline.</li>
+                <li>Automated monitoring: a scheduler polls RBI and SEBI every 12 hours and produces formal PDF compliance briefs.</li>
+              </ul>
+              <div class="tags">
+                <span>Python</span><span>Streamlit</span><span>Ollama</span><span>Llama 3</span><span>scikit-learn</span><span>RapidFuzz</span><span>ftfy</span><span>ReportLab</span><span>pytest</span>
+              </div>
+              <a class="project-link mono" href="https://github.com/abhinayv10/regulatory-change-impact-analyzer" target="_blank" rel="noopener">View code on GitHub <span class="arrow">↗</span></a>
+            </div>
+            <aside class="tech-card">
+              <div class="tech-card-head mono"><span>7 layers</span><span class="gold">LLM optional</span></div>
+              <ol class="arch">
+                <li><b>Ingest</b>PDF parsing, ftfy cleanup, metadata</li>
+                <li><b>Segment</b>hierarchical clause tree</li>
+                <li><b>Align</b>old ↔ new clause matching</li>
+                <li><b>Diff</b>words, numbers, dates, readability</li>
+                <li><b>Impact</b>NBFCs, banks, affected entities</li>
+                <li><b>Synthesise</b>constrained LLM or rule fallback</li>
+                <li><b>Export</b>formal compliance brief (PDF)</li>
+              </ol>
+              <div class="metrics">
+                <div><strong>424 / 425</strong><span>planted changes caught on unseen circulars</span></div>
+                <div><strong>1.00</strong><span>change F1, against 0.65 for a line-diff baseline</span></div>
+                <div><strong>56 / 57</strong><span>number changes read with the right old and new values</span></div>
+              </div>
+            </aside>
+          </article>
+
+          <!-- Project 5 -->
+          <article class="project reveal" data-tags="ml data">
+            <div class="project-main">
+              <div class="project-meta mono"><span class="project-num">05</span><span class="badge">Academic minor project · MIT Bengaluru</span></div>
+              <h3 class="project-title">CADE: Counterfactual Audit &amp; Decision Engine</h3>
+              <p class="project-sub">Did the promotion cause the sales, or would they have happened anyway?</p>
+              <p class="project-text">
+                BI dashboards report what happened. CADE audits historical promotional decisions across 1,115 Rossmann stores and 2.5 years of daily data
+                to estimate what each promotion actually changed, then scores how reliable each store's promotional behaviour is.
+              </p>
+              <ul class="highlights">
+                <li>Built an S-learner causal audit: XGBoost with Promo as a treatment feature. For each of 376,875 recorded promotion decisions it flips Promo, re-scores, and compares the counterfactual effect with the observed change.</li>
+                <li>Reached 10.78% MAPE on a held-out 6-month test, beating a linear baseline (13.00%). Traced the first model's 15.57% error to Sundays and fixed it with store-level history features, a 31% error reduction.</li>
+                <li>Designed the Assumption Deviation Index, a 0–100 reliability score combining deviation magnitude, consistency, sample confidence and direction. Calibrated it with percentile clipping so it separates stores into actionable tiers instead of rating nearly all of them reliable.</li>
+                <li>Built in leakage-safe validation (time-ordered splits, shifted lag features), grid search with early stopping, SHAP explainability and 50 tests, plus a rule-based decision engine and a query box that answers store and date questions from the cached audit.</li>
+              </ul>
+              <div class="tags">
+                <span>Python</span><span>XGBoost</span><span>SHAP</span><span>pandas</span><span>scikit-learn</span><span>Streamlit</span><span>Plotly</span><span>pytest</span>
+              </div>
+              <a class="project-link mono" href="https://github.com/abhinayv10/counterfactual-audit-and-decision-engine" target="_blank" rel="noopener">View code on GitHub <span class="arrow">↗</span></a>
+            </div>
+            <aside class="tech-card">
+              <div class="tech-card-head mono"><span>ADI tiers</span><span class="gold">0 – 100</span></div>
+              <div class="adi">
+                <div class="adi-row"><span class="adi-bar" style="--w:40%;--c:#e2725b"></span><span>0–40 · Unreliable · 126 stores</span></div>
+                <div class="adi-row"><span class="adi-bar" style="--w:70%;--c:#d9ad5f"></span><span>41–70 · Mixed · 445 stores</span></div>
+                <div class="adi-row"><span class="adi-bar" style="--w:100%;--c:#6fcf97"></span><span>71–100 · Reliable · 544 stores</span></div>
+              </div>
+              <ol class="arch">
+                <li><b>Model</b>XGBoost vs linear baseline (MAPE, RMSE, R²)</li>
+                <li><b>Audit</b>flip treatment, measure deviation</li>
+                <li><b>Score</b>aggregate into ADI per store</li>
+                <li><b>Decide</b>rule-based operational guidance</li>
+              </ol>
+              <div class="metrics">
+                <div><strong>10.78%</strong><span>test error (MAPE), baseline 13.00%</span></div>
+                <div><strong>376,875</strong><span>promotion decisions audited</span></div>
+                <div><strong>50</strong><span>automated tests</span></div>
+              </div>
+            </aside>
+          </article>
+
+          <!-- Project 6 -->
+          <article class="project reverse reveal" data-tags="data sim">
+            <div class="project-main">
+              <div class="project-meta mono"><span class="project-num">06</span><span class="badge">Traffic simulation · Sim-to-real</span></div>
+              <h3 class="project-title">GLOSA Simulation</h3>
+              <p class="project-sub">Speed advice at traffic lights, taken from simulation to real recorded traffic</p>
+              <p class="project-text">
+                GLOSA (Green Light Optimal Speed Advisory) tells a driver which speed to hold so the next lights are green on arrival.
+                I built the full advisory stack (robust speed bands, a re-planning planner, signal forecasts, a queue model and signal-aware routing),
+                proved it in SUMO, then validated it on 662 real recorded trips on Lankershim Blvd, Los Angeles, using the signal timing the city recorded that morning.
+              </p>
+              <ul class="highlights">
+                <li><strong>Simulation:</strong> over 255 paired trips per setting (5 seeds × 51 departures), the advice cut stops 85% on fixed-time signals (1.89 → 0.28 per trip) and 91% on actuated ones, using 3.4% less fuel for only 16 s of extra travel time.</li>
+                <li><strong>Queue model:</strong> added a queue model that raised zero-stop trips from 18% to 73% and eliminated broken green-light promises (0.78 per trip → 0).</li>
+                <li><strong>Signal forecasting:</strong> predicted the start of green 60 s ahead with a mean error of 1.06 s by conditioning on cross-street demand, over 20× more accurate than the published timing plan (22.6 s).</li>
+                <li><strong>Timing from ordinary cars:</strong> recovered fixed-time signal plans to within 0.2 s from just 5% of cars reporting position for an hour. Advice built on them matched advice from the true plan.</li>
+                <li><strong>Energy and routing:</strong> showed the advice saves an electric car 20% of its battery use (4% of fuel for a petrol car), and that signal-aware routing captures about two thirds of a perfect-knowledge oracle's gain.</li>
+                <li><strong>Real-world validation:</strong> built a ghost-car replay of 662 recorded NGSIM trips, gated on realism before any test (simulated drivers within 0.04 stops per trip of real ones). It surfaced a sim-to-real gap on dense rush-hour platoons and showed that real drivers brake half as hard as the planner assumed (1.52 vs 3.0 m/s²).</li>
+                <li><strong>Diagnosis and fix:</strong> isolated the cause across ten planner variants (over-cautious margins and platoon-blind arrival estimates), then confirmed the fix in a single pre-registered test on 264 held-out trips: 21% fewer stops and 8.2 s faster per trip than the original planner, bringing it level with unadvised drivers on a corridor where only 37% of stops are the kind speed advice can avoid.</li>
+                <li><strong>Engineering:</strong> 23 architecture decision records, a reproducibility manifest (commit, seeds, config) for every result, 147 automated tests, and a Streamlit dashboard with a 3D trip replay.</li>
+              </ul>
+              <div class="tags">
+                <span>Python</span><span>SUMO / TraCI</span><span>NGSIM</span><span>NumPy</span><span>pandas</span><span>Streamlit</span><span>Plotly</span><span>pytest</span>
+              </div>
+              <a class="project-link mono" href="https://github.com/abhinayv10/glosa-simulation" target="_blank" rel="noopener">View code on GitHub <span class="arrow">↗</span></a>
+            </div>
+            <aside class="tech-card">
+              <div class="tech-card-head mono"><span>evaluation ladder</span><span class="gold">sim → real</span></div>
+              <ol class="arch">
+                <li><b>Synthetic corridors</b>8 signals, fixed-time and actuated: stops −85% / −91%</li>
+                <li><b>SUMO copy of Lankershim</b>the real corridor rebuilt in simulation</li>
+                <li><b>Real recorded traffic</b>ghost-car replay with a realism gate: sim-to-real gap found</li>
+                <li><b>Diagnosed fix</b>pre-registered test on 264 held-out trips: stops −21%</li>
+              </ol>
+              <div class="metrics">
+                <div><strong>−85%</strong><span>stops in simulation, 255 paired trips</span></div>
+                <div><strong>1.06 s</strong><span>error forecasting green 60 s ahead</span></div>
+                <div><strong>−21%</strong><span>stops after the diagnosed fix, on held-out real trips</span></div>
+              </div>
+            </aside>
+          </article>
+
+          <!-- Project 7 -->
+          <article class="project reveal" data-tags="llm data">
+            <div class="project-main">
+              <div class="project-meta mono"><span class="project-num">07</span><span class="badge">Chaos engineering · Bosch hackathon</span></div>
+              <h3 class="project-title">Resilience Testing Lab</h3>
+              <p class="project-sub">When a dependency fails, what breaks for users, and can an agent fix it without being told?</p>
+              <p class="project-text">
+                The lab runs Paperless-ngx in an isolated Docker Compose sandbox with PostgreSQL and Valkey, and sends it a fixed synthetic workload.
+                It injects one bounded, reversible fault at a time and measures the effect on five user workflows: whether users can still open, list and upload documents,
+                not just whether the container survives.
+              </p>
+              <ul class="highlights">
+                <li>Designed safety-first chaos engineering: a policy approves each experiment, a human confirms it, a watchdog removes every fault at its deadline, and rollback is automatic. AI models propose and interpret; a fixed rule table chooses the fix.</li>
+                <li>Ran all 15 fault scenarios live (8 fault types across database, broker and web server) over 88 recorded experiments, with every injected fault removed and recovery verified. The stack scored 80.6/100 overall.</li>
+                <li>Pinpointed where users get hurt: a refused database connection fails fast (about 50 ms), but a paused, slow or lossy one holds every request for the full 5 s timeout. That points to database timeouts with fail-fast handling as the highest-value fix. The worst case was a database crash (resilience 36.7).</li>
+                <li>Built a self-healing agent that, without being told what was injected, resolved 26 of 27 incidents, detecting faults in a median 3.1 s and restoring verified normal service in 20.9 s.</li>
+                <li>Benchmarked an LLM diagnoser (Groq) against a rule-based one: both classified every incident correctly, so the lab runs at full accuracy with or without AI. 204 automated tests cover it.</li>
+              </ul>
+              <div class="tags">
+                <span>Python</span><span>FastAPI</span><span>LangGraph</span><span>Docker Compose</span><span>PostgreSQL</span><span>Valkey</span><span>tc netem</span><span>SQLite</span><span>pytest</span>
+              </div>
+              <a class="project-link mono" href="https://github.com/abhinayv10/resilience-testing-lab" target="_blank" rel="noopener">View code on GitHub <span class="arrow">↗</span></a>
+            </div>
+            <aside class="tech-card">
+              <div class="tech-card-head mono"><span>control loop</span><span class="gold">AI optional</span></div>
+              <ol class="arch">
+                <li><b>Scan</b>discover the stack, run read-only probes</li>
+                <li><b>Select</b>rank weak points (AI or rules)</li>
+                <li><b>Approve</b>safety policy, then human confirmation</li>
+                <li><b>Inject</b>baseline, bounded fault, automatic rollback</li>
+                <li><b>Heal</b>detect, diagnose, fix, verify</li>
+                <li><b>Score</b>deterministic analysis and reports</li>
+              </ol>
+              <div class="metrics">
+                <div><strong>26 / 27</strong><span>incidents self-healed, no hints given</span></div>
+                <div><strong>20.9 s</strong><span>median time to verified recovery</span></div>
+                <div><strong>15 / 15</strong><span>fault scenarios injected live, all recovered</span></div>
+              </div>
+            </aside>
+          </article>
+
+          <!-- Project 8 -->
+          <article class="project reverse reveal" data-tags="apps">
+            <div class="project-main">
+              <div class="project-meta mono"><span class="project-num">08</span><span class="badge badge-live">● Live · Web app</span></div>
+              <h3 class="project-title">Mapdah</h3>
+              <p class="project-sub">Learn every country on an antique world map that fills in as you learn</p>
+              <p class="project-text">
+                Mapdah is a geography trainer built around a world map. You go on expeditions region by region, keep countries fresh with spaced-repetition reviews
+                and drills, and play a daily Mystery Country game that is the same for everyone.
+              </p>
+              <ul class="highlights">
+                <li>Canvas world map drawn with d3 and Natural Earth data. Each country is inked in as you learn it, darker as you master it.</li>
+                <li>A spaced-repetition review schedule decides the one next step each day. Expeditions through sub-regions earn passport stamps, and drills cover flags, capitals and lookalikes.</li>
+                <li>Mystery Country gives five hints, from obscure to obvious. Three are hand-written for each country and the rest are built from the data, with scoring and shareable results.</li>
+                <li>Static, no-build PWA that works offline, with backup and GitHub Gist sync between devices. CI runs data checks (for example, no hint gives the answer away) and Puppeteer browser tests before each deploy.</li>
+              </ul>
+              <div class="tags">
+                <span>JavaScript</span><span>d3</span><span>Canvas</span><span>SVG animation</span><span>Service worker</span><span>IndexedDB</span><span>Puppeteer</span><span>GitHub Actions</span>
+              </div>
+              <div class="app-cta">
+                <a class="btn btn-primary" href="https://abhinayv10.github.io/mapdah/" target="_blank" rel="noopener">Play today's mystery <span class="arrow">→</span></a>
+                <a class="project-link mono" href="https://github.com/abhinayv10/mapdah" target="_blank" rel="noopener">Code <span class="arrow">↗</span></a>
+              </div>
+              <p class="app-note mono">Free · no sign-up · works on your phone</p>
+            </div>
+            <aside class="tech-card">
+              <a class="app-preview" href="https://abhinayv10.github.io/mapdah/" target="_blank" rel="noopener" aria-label="Open Mapdah">
+                <span class="app-bar" aria-hidden="true"><i></i><i></i><i></i><span>abhinayv10.github.io/mapdah</span></span>
+                <img src="img/mapdah.jpg" alt="Mapdah's map room: an antique world map with Professor Barnaby welcoming you" width="960" height="600" loading="lazy" />
+                <span class="app-play" aria-hidden="true">▶ Try it now</span>
+              </a>
+              <div class="tech-card-head mono"><span>sections</span><span class="gold">offline-first</span></div>
+              <ol class="arch">
+                <li><b>Atlas</b>your map and today's one next step</li>
+                <li><b>Expeditions</b>sub-regions along a dotted route, with stamps</li>
+                <li><b>Drills</b>flags, capitals, region blitz, weak spots</li>
+                <li><b>Mystery</b>one country a day, the same for everyone</li>
+                <li><b>Journal</b>heatmap, upcoming reviews, trickiest countries</li>
+              </ol>
+              <div class="metrics">
+                <div><strong>23</strong><span>browser checks run before every deploy</span></div>
+                <div><strong>591</strong><span>hints checked in CI for giveaways</span></div>
+                <div><strong>0</strong><span>servers: offline, syncs through GitHub Gist</span></div>
+              </div>
+            </aside>
+          </article>
+
+          <!-- Project 9 -->
+          <article class="project reveal" data-tags="apps">
+            <div class="project-main">
+              <div class="project-meta mono"><span class="project-num">09</span><span class="badge badge-live">● Live · Web app</span></div>
+              <h3 class="project-title">Tapdah</h3>
+              <p class="project-sub">Learn Morse code by ear with a telegraph key you play with the spacebar</p>
+              <p class="project-text">
+                Tapdah is an installable, offline web app that teaches Morse the way operators learn it: by sound, with new characters unlocked in Koch order.
+                It is Mapdah's sister app, with the same look.
+              </p>
+              <ul class="highlights">
+                <li>Modes: send lessons, listen drills, and a free key that decodes onto a paper tape. Tones are generated live with the Web Audio API.</li>
+                <li>Lessons follow the Koch order over 41 characters, unlocking each at 90% accuracy. Then the app switches to whole words, closing up the gaps and raising the speed up to 30 wpm.</li>
+                <li>Practice with Dottie, an animated SVG telegrapher who chats in Morse through a rule-based engine (no LLM). She answers questions, explains operator shorthand like 73 and QRS, and remembers what you told her.</li>
+                <li>Today's telegram is a daily game with 1000-point scoring and shareable results. On phones, a big on-screen spacebar reads touch events directly.</li>
+              </ul>
+              <div class="tags">
+                <span>JavaScript</span><span>Web Audio API</span><span>SVG animation</span><span>PWA</span><span>Service worker</span><span>GitHub Pages</span>
+              </div>
+              <div class="app-cta">
+                <a class="btn btn-primary" href="https://abhinayv10.github.io/tapdah/" target="_blank" rel="noopener">Hear HELLO in Morse <span class="arrow">→</span></a>
+                <a class="project-link mono" href="https://github.com/abhinayv10/tapdah" target="_blank" rel="noopener">Code <span class="arrow">↗</span></a>
+              </div>
+              <p class="app-note mono">Free · no sign-up · works on your phone</p>
+            </div>
+            <aside class="tech-card">
+              <a class="app-preview" href="https://abhinayv10.github.io/tapdah/" target="_blank" rel="noopener" aria-label="Open Tapdah">
+                <span class="app-bar" aria-hidden="true"><i></i><i></i><i></i><span>abhinayv10.github.io/tapdah</span></span>
+                <img src="img/tapdah.jpg" alt="Tapdah's introduction: HELLO written in dots and dashes on paper tape, with Dottie the telegrapher" width="960" height="600" loading="lazy" />
+                <span class="app-play" aria-hidden="true">▶ Try it now</span>
+              </a>
+              <div class="tech-card-head mono"><span>modes</span><span class="gold">Koch order</span></div>
+              <ol class="arch">
+                <li><b>Intro</b>dits, dahs, timing and the key</li>
+                <li><b>Send</b>key the character shown</li>
+                <li><b>Listen</b>hear a character, name it</li>
+                <li><b>Practice</b>conversation with Dottie</li>
+                <li><b>Telegram</b>one message a day for everyone</li>
+              </ol>
+              <div class="metrics">
+                <div><strong>160 KB</strong><span>of code in total, no framework</span></div>
+                <div><strong>0</strong><span>JS libraries, no backend</span></div>
+                <div><strong>PWA</strong><span>installable, works offline</span></div>
+              </div>
+            </aside>
+          </article>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section class="section" id="experience">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num mono">03</span>
+          <h2 class="section-title">Experience &amp; education</h2>
+          <span class="section-line"></span>
+        </div>
+        <div class="timeline">
+          <div class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="tl-period mono">May – Jul 2026 · Hyderabad</div>
+            <h3 class="tl-role">AI/ML Intern</h3>
+            <div class="tl-org">Next Skills 360</div>
+            <ul class="tl-bullets">
+              <li>Identified the post-course churn problem, then proposed and built Vaartham as a production feature integrated into the company's learning ecosystem.</li>
+              <li>Owned the end-to-end data and AI pipeline: content ingestion, filtering, LLM classification, multilingual generation, human review and API delivery.</li>
+              <li>Built operational tooling: RBAC admin portal, configurable workflows and scheduling, monitoring and cost dashboards, and a documented public API used by multiple NS360 apps.</li>
+              <li>Deployed on AWS (EC2 + Bedrock). It serves hundreds of human-reviewed content cards.</li>
+            </ul>
+            <div class="tags small"><span>LLM pipelines</span><span>AWS Bedrock</span><span>Data ingestion</span><span>FastAPI</span><span>Telemetry</span></div>
+          </div>
+          <div class="tl-item reveal">
+            <span class="tl-dot"></span>
+            <div class="tl-period mono">2023 – 2027 · Bengaluru</div>
+            <h3 class="tl-role">B.Tech, Computer Science &amp; Engineering (Specialization in AI, Minor in Data Analytics)</h3>
+            <div class="tl-org">Manipal Institute of Technology, Bengaluru</div>
+            <ul class="tl-bullets">
+              <li>Minor project: CADE, a counterfactual audit system for retail promotional decisions using XGBoost, SHAP and a custom reliability index.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section class="section" id="skills">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num mono">04</span>
+          <h2 class="section-title">Toolkit</h2>
+          <span class="section-line"></span>
+        </div>
+        <div class="bento">
+          <div class="bento-card wide reveal">
+            <div class="bento-head mono"><span>01</span>AI · LLM systems</div>
+            <div class="tags"><span>AWS Bedrock</span><span>Claude Haiku</span><span>Ollama</span><span>Llama 3</span><span>Prompt templates</span><span>JSON-schema output</span><span>LLM fallbacks</span><span>Human-in-the-loop</span><span>Claim extraction</span><span>Multilingual generation</span></div>
+          </div>
+          <div class="bento-card reveal">
+            <div class="bento-head mono"><span>02</span>Machine learning</div>
+            <div class="tags"><span>PyTorch</span><span>Transformers</span><span>GAT</span><span>CVAE</span><span>GRU</span><span>XGBoost</span><span>SHAP</span><span>scikit-learn</span><span>Causal inference</span><span>Conformal prediction</span></div>
+          </div>
+          <div class="bento-card reveal">
+            <div class="bento-head mono"><span>03</span>Data Science</div>
+            <div class="tags"><span>Python</span><span>pandas</span><span>NumPy</span><span>SQL (SQLite)</span><span>Statistical testing</span><span>Bootstrap CIs</span><span>Sensitivity analysis</span><span>Data cleaning</span><span>ETL pipelines</span></div>
+          </div>
+          <div class="bento-card reveal">
+            <div class="bento-head mono"><span>04</span>Cloud · Ops</div>
+            <div class="tags"><span>AWS EC2</span><span>DynamoDB / S3</span><span>Cost Explorer</span><span>Sentry</span><span>Watchdogs</span><span>Rollback</span></div>
+          </div>
+          <div class="bento-card reveal">
+            <div class="bento-head mono"><span>05</span>Dashboards · Documents</div>
+            <div class="tags"><span>Streamlit dashboards</span><span>Plotly</span><span>pdfplumber</span><span>Playwright</span><span>RapidFuzz</span><span>TF-IDF</span><span>difflib</span><span>RSS</span></div>
+          </div>
+          <div class="bento-card wide reveal">
+            <div class="bento-head mono"><span>06</span>Engineering practices</div>
+            <div class="tags"><span>Baseline benchmarking</span><span>Held-out evaluation</span><span>Bootstrap confidence intervals</span><span>Pre-registered tests</span><span>Leakage prevention</span><span>Time-based validation</span><span>Reproducible results</span><span>LLM cost awareness</span><span>Observability</span><span>pytest</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="section-head reveal">
+          <span class="section-num mono">05</span>
+          <h2 class="section-title">Contact</h2>
+          <span class="section-line"></span>
+        </div>
+        <div class="contact-grid">
+          <div class="reveal">
+            <p class="contact-big">Let's build something that <span class="gold">ships</span>.</p>
+            <p class="contact-desc">I'm looking for AI/ML engineering and Data Science roles. If you have a role, a project, or a question about any of these systems, my inbox is open.</p>
+            <div class="channels">
+              <a class="channel" href="mailto:abhinayrv.15@gmail.com">
+                <span class="mono">email</span><span>abhinayrv.15@gmail.com</span><span class="arrow">↗</span>
+              </a>
+              <a class="channel" href="https://www.linkedin.com/in/abhinayrv/" target="_blank" rel="noopener">
+                <span class="mono">linkedin</span><span>linkedin.com/in/abhinayrv</span><span class="arrow">↗</span>
+              </a>
+              <a class="channel" href="https://github.com/abhinayv10" target="_blank" rel="noopener">
+                <span class="mono">github</span><span>github.com/abhinayv10</span><span class="arrow">↗</span>
+              </a>
+            </div>
+          </div>
+          <!-- Sends through Formspree (see script.js); falls back to the visitor's email app. -->
+          <form class="contact-form reveal" name="contact" id="contactForm">
+            <p class="hidden"><label>Don't fill this out: <input type="text" name="_gotcha" tabindex="-1" autocomplete="off" /></label></p>
+            <div class="form-row">
+              <label><span class="mono">name</span><input type="text" name="name" required autocomplete="name" /></label>
+              <label><span class="mono">email</span><input type="email" name="email" required autocomplete="email" /></label>
+            </div>
+            <label><span class="mono">message</span><textarea name="message" rows="5" required></textarea></label>
+            <button type="submit" class="btn btn-primary">Send message <span class="arrow">→</span></button>
+            <p class="form-status mono" id="formStatus" role="status"></p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-row mono">
+      <span>© <span id="year"></span> Abhinay Vummenthala</span>
+      <span>Built with care · Bengaluru, IN</span>
+      <a href="#top" class="to-top">Back to top ↑</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
