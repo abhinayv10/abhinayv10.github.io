@@ -224,13 +224,13 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .tags span { font-family: var(--font-mono); font-size: .7rem; color: var(--text-2); padding: 5px 11px; background: var(--surface); border: 1px solid var(--border); border-radius: 6px; transition: border-color .2s, color .2s; }
 .tags span:hover { border-color: rgba(var(--accent-rgb), .5); color: var(--text); }
 .tags.small span { font-size: .66rem; }
-.project-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 18px; font-size: .78rem; color: var(--accent); border-bottom: 1px solid transparent; transition: border-color .2s; }
+.project-link { display: inline-flex; align-items: center; gap: 6px; margin-top: 30px; font-size: .78rem; color: var(--accent); border-bottom: 1px solid transparent; transition: border-color .2s; }
 .project-link:hover { border-bottom-color: var(--accent); }
 .project-link .arrow { transition: transform .25s var(--ease); }
 .project-link:hover .arrow { transform: translate(2px, -2px); }
 .project-link + .project-link { margin-left: 24px; }
-.app-links { display: flex; flex-wrap: wrap; gap: 0 24px; }
-.app-links .project-link + .project-link { margin-left: 0; }
+.app-links { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-top: 30px; }
+.app-links .project-link, .app-links .project-link + .project-link { margin: 0; }
 .app-preview { position: relative; display: block; margin-bottom: 22px; border: 1px solid var(--border-hover); border-radius: 12px; overflow: hidden; background: #111; transition: transform .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease); }
 .app-preview:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 18px 40px rgba(0, 0, 0, .45); }
 .app-bar { display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-bottom: 1px solid var(--border); font-family: var(--font-mono); font-size: .66rem; color: var(--text-2); }
