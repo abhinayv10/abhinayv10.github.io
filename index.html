@@ -80,22 +80,16 @@
             <span class="hollow">Vummenthala</span>
           </h1>
           <p class="hero-role mono reveal">I build <span class="gold" id="typed">LLM pipelines</span><span class="caret">_</span></p>
-          <p class="hero-tagline hero-lead reveal">
-            AI/ML engineer and Data Scientist. I take a question from raw data to a working model and a clear answer,
-            with pipelines, statistical evaluation and dashboards. I pair LLMs with deterministic checks, so their output is reliable, explainable and measurable.
-          </p>
-          <p class="hero-tagline hero-ai reveal">
-            At this point in software development, not using AI means leaving productivity on the table. I build with AI coding agents
-            to move faster, and I stay accountable for everything they write: I scope the work before the agent starts, understand and
-            review every change, gate it behind tests, and treat security and privacy as non-negotiable. AI speed is only worth it when
-            someone who understands the system is steering.
+          <p class="hero-tagline reveal">
+            I build AI and data systems that hold up on real data, not just in demos: LLM pipelines, deep-learning models
+            and causal analyses, each tested against a simple baseline.
           </p>
           <div class="hero-actions reveal">
             <a href="#work" class="btn btn-primary">View work <span class="arrow">→</span></a>
             <a href="resume.pdf" class="btn btn-ghost" target="_blank" rel="noopener">Résumé ↗</a>
           </div>
           <div class="hero-stats reveal">
-            <div><strong>9</strong><span>systems built</span></div>
+            <div><strong>9</strong><span>projects shipped</span></div>
             <div><strong>AWS</strong><span>production deploy</span></div>
             <div><strong>590+</strong><span>automated tests</span></div>
           </div>
@@ -106,7 +100,7 @@
           <div class="terminal">
             <div class="terminal-bar">
               <span class="dot"></span><span class="dot"></span><span class="dot"></span>
-              <span class="terminal-title mono">vaartham / pipeline.run</span>
+              <span class="terminal-title mono">nextskills / pipeline.run</span>
             </div>
             <div class="terminal-body mono" id="terminal">
               <!-- filled by script.js -->
@@ -145,9 +139,13 @@
               that turn messy, unstructured data into decisions people can act on.
             </p>
             <p>
-              As an AI/ML intern at Next Skills 360, I proposed and shipped <strong>Vaartham</strong>, a bilingual
-              English–Telugu news and opportunities platform that brings students back to the learning apps after a course ends.
+              As an AI/ML intern at Next Skills 360, I proposed and shipped an application that brings students back to the
+              company's learning apps after a course ends: a daily bilingual English–Telugu feed of news, scholarships and jobs.
               I owned the data and AI pipeline end to end, from ingestion and LLM classification to human review and delivery on AWS.
+            </p>
+            <p>
+              I build with AI coding agents, and I stay accountable for what they write. I scope the work before the agent starts,
+              review every change, gate it behind tests, and treat security and privacy as non-negotiable.
             </p>
             <p>
               I hold every system to a measurable bar: benchmarks with known answers, tests on data the model has never seen,
@@ -201,20 +199,26 @@
           <article class="project reveal" data-tags="llm data">
             <div class="project-main">
               <div class="project-meta mono"><span class="project-num">01</span><span class="badge badge-live">● In production · Internship</span></div>
-              <h3 class="project-title">Vaartham</h3>
-              <p class="project-sub">Bilingual micro-news &amp; opportunities platform for Next Skills 360</p>
+              <h3 class="project-title">Student Re-engagement Feed</h3>
+              <p class="project-sub"><span class="label mono">Problem</span>Students stopped opening the company's learning apps once they finished a course.</p>
               <p class="project-text">
-                Students had little reason to return after completing a course. Vaartham is a daily engagement hook with
-                short English–Telugu news cards for passive vocabulary practice, plus a feed of scholarships, internships and
-                government schemes that rural families may otherwise never hear about. A shared, tagged content repository
-                serves several NS360 apps, each pulling its own slice through a documented API.
+                <span class="label mono">What I built</span>A production content platform. RSS and Playwright ingestion with hash and fuzzy dedup,
+                one Claude Haiku 4.5 (AWS Bedrock) call per article for topic, age bucket and rationale, native English–Telugu generation
+                at CEFR A1/A2/B1 levels, human review, and a FastAPI API that serves several company apps through per-app keys.
               </p>
               <ul class="highlights">
-                <li>Designed and built the full data and AI pipeline: RSS + Playwright ingestion, no-discard filtering, Claude Haiku 4.5 (Bedrock) classification and native bilingual generation at A1/A2/B1 reading levels.</li>
-                <li>Engineered a child-safety layer: an age-bucket signal instead of a brittle keyword blocklist, a safe 18+ default for anything unclassified, and human review of every card before it reaches a child.</li>
-                <li>Built the operations layer: FastAPI admin portal with server-side page-level RBAC, live-editable scheduling and filters, per-app API keys, and token/cost and funnel telemetry.</li>
-                <li>Architected config-driven seams for storage (SQLite → DynamoDB + S3), LLM provider (mock → Bedrock) and the serving contract, and shipped it to AWS EC2 with a watchdog and documented rollback.</li>
+                <li>Designed the child-safety layer: LLM age-bucket classification instead of a keyword blocklist, an 18+ default for anything unclassified, and reviewer approval of every card before release.</li>
+                <li>Built the operations layer: a FastAPI admin portal with server-side page-level RBAC, live-editable scheduling and filters, and per-run token, cost and funnel telemetry.</li>
+                <li>Architected config-driven seams for storage (SQLite → DynamoDB + S3) and LLM provider (mock → Bedrock), deployed on AWS EC2 with a watchdog and documented rollback.</li>
               </ul>
+              <details class="more">
+                <summary class="mono">More detail</summary>
+                <ul class="highlights">
+                  <li>The feed pairs short English–Telugu news cards, for passive vocabulary practice, with scholarships, internships and government schemes that rural families may otherwise never hear about.</li>
+                  <li>No-discard filtering: recency, per-source caps and opinion routing, with every dropped article archived with a reason, and bad batches quarantined.</li>
+                  <li>One shared, tagged content repository serves several company apps, each pulling its own slice through a documented API and saved channel queries.</li>
+                </ul>
+              </details>
               <div class="tags">
                 <span>Python</span><span>FastAPI</span><span>AWS Bedrock</span><span>Claude Haiku 4.5</span><span>EC2</span><span>SQLite</span><span>Firestore</span><span>Playwright</span><span>RapidFuzz</span>
               </div>
@@ -229,8 +233,8 @@
                 <li><b>Deliver</b>GET /api/cards with per-app keys and saved channel queries</li>
               </ol>
               <div class="metrics">
-                <div><strong>100s</strong><span>human-reviewed cards served</span></div>
                 <div><strong>100%</strong><span>of cards human-reviewed before a child sees them</span></div>
+                <div><strong>100s</strong><span>human-reviewed cards served</span></div>
                 <div><strong>~$0.03</strong><span>LLM spend per month on Bedrock (Haiku 4.5)</span></div>
               </div>
             </aside>
@@ -241,18 +245,26 @@
             <div class="project-main">
               <div class="project-meta mono"><span class="project-num">02</span><span class="badge">Deep learning · Pedestrian forecasting</span></div>
               <h3 class="project-title">Multi-Agent Trajectory Prediction</h3>
-              <p class="project-sub">Multimodal pedestrian forecasting, from model design to a robot-safety benchmark</p>
+              <p class="project-sub"><span class="label mono">Problem</span>Delivery robots and self-driving cars need to predict where nearby pedestrians will walk next.</p>
               <p class="project-text">
-                From 3.2 seconds of observed motion, the model predicts six plausible 4.8-second futures for every pedestrian in the scene,
-                combining temporal, social and map context. I evaluated it to research standard: leave-one-scene-out on ETH/UCY, nuScenes-mini,
-                3 seeds per configuration, a full component ablation, and a closed-loop delivery-robot simulation on a real recorded pavement.
+                <span class="label mono">What I built</span>A multimodal forecaster that combines a Transformer history encoder, a graph-attention social layer,
+                map cross-attention, goal prediction and a CVAE–GRU decoder. It predicts six possible 4.8-second futures per pedestrian,
+                evaluated leave-one-scene-out on ETH/UCY against constant-velocity and LSTM baselines.
               </p>
               <ul class="highlights">
-                <li>Built a hybrid architecture end to end: Transformer history encoder, Graph Attention social layer, map cross-attention, TNT-style goal prediction, a CVAE and an autoregressive GRU decoder, with 20 candidates ranked by a learned scorer. Inference takes 7.8 ms per scene on a laptop CPU.</li>
-                <li>Audited the data pipeline and fixed four issues that were silently skewing results: misstated timing (2 Hz keyframes, not 4 Hz), unfiltered agent types, validation leakage and an all-zero map input. Also fixed bugs in the decoder, ranker and goal candidates, and rewrote the attention code for about 35× faster training.</li>
-                <li>Diagnosed the candidate selector with a validation study and replaced it with one candidate per goal, cutting minFDE@6 by 8% (0.87 m → 0.80 m) without retraining. Benchmarked against constant-velocity and LSTM baselines (0.76 m) to show exactly where the added structure pays off.</li>
-                <li>Built a closed-loop robot-safety benchmark: 224 trips per predictor, block-bootstrap confidence intervals and conformal safety margins. Prediction cut pedestrian contacts from 54% of trips to 14%, and the learned models also reduced close passes.</li>
+                <li>Audited the data pipeline and fixed four issues that were silently skewing results, including validation leakage and an all-zero map input. Rewrote the attention code for 35× faster training.</li>
+                <li>Replaced the learned ranker with one candidate per goal after a validation study, cutting minFDE@6 from 0.87 m to 0.80 m without retraining.</li>
+                <li>Built a closed-loop robot-safety benchmark: 224 trips per predictor, with bootstrap confidence intervals and conformal safety margins.</li>
               </ul>
+              <details class="more">
+                <summary class="mono">More detail</summary>
+                <ul class="highlights">
+                  <li>The model reads 3.2 seconds of observed motion and combines temporal, social and map context. Goal prediction is TNT-style, and 20 candidates are reduced to the final 6. Inference takes 7.8 ms per scene on a laptop CPU.</li>
+                  <li>The four data issues: misstated timing (2 Hz keyframes, not 4 Hz), unfiltered agent types, validation leakage and an all-zero map input. Also fixed bugs in the decoder, ranker and goal candidates.</li>
+                  <li>Evaluated to research standard: leave-one-scene-out on ETH/UCY, nuScenes-mini, 3 seeds per configuration and a full component ablation. The LSTM baseline (0.76 m) shows exactly where the added structure pays off.</li>
+                  <li>The benchmark simulates a delivery robot on a real recorded pavement. Even simple prediction cut robot–pedestrian contacts from 54% to 14% of trips, and the learned models also reduced close passes.</li>
+                </ul>
+              </details>
               <div class="tags">
                 <span>PyTorch</span><span>Transformer</span><span>GAT</span><span>CVAE</span><span>GRU</span><span>ETH/UCY</span><span>nuScenes</span><span>Conformal prediction</span><span>pytest</span>
               </div>
@@ -268,8 +280,8 @@
                 <li><b>Select</b>20 candidates → 6 trajectories</li>
               </ol>
               <div class="metrics">
-                <div><strong>54% → 14%</strong><span>robot trips with a pedestrian contact, with prediction</span></div>
                 <div><strong>35×</strong><span>faster training after rewriting the attention code</span></div>
+                <div><strong>−8%</strong><span>minFDE@6 (0.87 m → 0.80 m), no retraining</span></div>
                 <div><strong>7.8 ms</strong><span>per scene on a laptop CPU, real time</span></div>
               </div>
             </aside>
@@ -280,18 +292,25 @@
             <div class="project-main">
               <div class="project-meta mono"><span class="project-num">03</span><span class="badge">NLP · Hybrid AI</span></div>
               <h3 class="project-title">Financial News Contradiction Analyzer</h3>
-              <p class="project-sub">Where do two credible sources disagree, and by how much?</p>
+              <p class="project-sub"><span class="label mono">Problem</span>Two reports on the same financial event often disagree on figures, dates or quotes, and analysts have to catch it by hand.</p>
               <p class="project-text">
-                Analysts and compliance teams often get two reports on the same financial event with different numbers, dates or quotes.
-                The tool extracts structured claims from article URLs or PDFs, aligns them, and produces an explainable report of where they agree, conflict, or can't be verified.
+                <span class="label mono">What I built</span>A hybrid claim-comparison pipeline. LLM structured claim extraction (entity, value, date, source quote)
+                from URLs or PDFs, RapidFuzz claim alignment, and unit-normalised numeric and date checks with tolerances that settle clear
+                cases before any LLM call.
               </p>
               <ul class="highlights">
-                <li>Built LLM-driven structured claim extraction (entity, value, date, type, source quote) with a heuristic fallback and a disk-cached, OpenAI-compatible client that runs on hosted or local (Ollama) models.</li>
-                <li>Designed hybrid detection: unit-normalised numeric and date checks with tolerance thresholds settle clear-cut cases deterministically, and the LLM is called only for what the rules can't resolve.</li>
-                <li>Built a synthetic stress-test harness that plants scripted edits in real articles (changed figures, flipped directions, negated quotes, harmless rewrites) so the correct label is known by construction. The rules engine alone reaches 0.83 conflict F1 at 0.90 precision, against 0.65 for a diff baseline, with zero false alarms on unedited text and no LLM cost. The harness also surfaced a parsing gap ("per cent"), which I fixed.</li>
-                <li>Building a hand-labelled benchmark for real-world accuracy: span-level claim pairs, a second annotator for Cohen's kappa, a fixed dev/test split, and a blind labelling tool that never shows the analyzer's output.</li>
-                <li>Streamlit dashboard with side-by-side claims, confidence scores and an overall alignment score, exporting to JSON and ReportLab PDF.</li>
+                <li>Built a stress-test harness that plants scripted edits in real articles (changed figures, flipped directions, negated quotes, harmless rewrites), so the correct label is known by construction.</li>
+                <li>Rules alone reach 0.83 conflict F1 at 0.90 precision, against 0.65 for a diff baseline, with zero false alarms on unedited text. The harness also exposed a "per cent" parsing gap, now fixed.</li>
+                <li>Building a hand-labelled benchmark with a second annotator for Cohen's kappa, a fixed dev/test split and a blind labelling tool.</li>
               </ul>
+              <details class="more">
+                <summary class="mono">More detail</summary>
+                <ul class="highlights">
+                  <li>Claim extraction has a heuristic fallback and a disk-cached, OpenAI-compatible client that runs on hosted or local (Ollama) models. The LLM is called only for what the rules can't resolve.</li>
+                  <li>The hand-labelled benchmark uses span-level claim pairs, and the labelling tool never shows the analyzer's output.</li>
+                  <li>Streamlit dashboard with side-by-side claims, confidence scores and an overall alignment score, exporting to JSON and ReportLab PDF.</li>
+                </ul>
+              </details>
               <div class="tags">
                 <span>Python</span><span>Streamlit</span><span>OpenAI API</span><span>Ollama</span><span>newspaper3k</span><span>pdfplumber</span><span>RapidFuzz</span><span>ReportLab</span><span>pytest</span>
               </div>
@@ -319,18 +338,25 @@
             <div class="project-main">
               <div class="project-meta mono"><span class="project-num">04</span><span class="badge">Document intelligence · Offline-first</span></div>
               <h3 class="project-title">Regulatory Change Impact Analyzer</h3>
-              <p class="project-sub">Clause-level diffs and compliance briefs for RBI / SEBI circulars</p>
+              <p class="project-sub"><span class="label mono">Problem</span>When the RBI or SEBI revises a circular, compliance teams must find every changed threshold, deadline and obligation.</p>
               <p class="project-text">
-                When a circular is revised, compliance teams need to know exactly what changed: which thresholds, which deadlines, who is affected, and what to do.
-                I built a seven-layer deterministic pipeline that does the analysis, with a local LLM writing the plain-English summary and a rule engine as an automatic fallback.
+                <span class="label mono">What I built</span>A seven-layer deterministic pipeline: hierarchical clause segmentation, RapidFuzz or TF-IDF alignment
+                with greedy or Hungarian matching, and a diff engine for word, numeric (including ₹ amounts), date and readability changes.
+                A constrained Llama 3 summary (Ollama, JSON schema) sits on top, with a rule-based fallback for offline use.
               </p>
               <ul class="highlights">
-                <li>Built hierarchical clause segmentation that preserves parent–child structure, and clause alignment with RapidFuzz or TF-IDF scoring and greedy or Hungarian matching.</li>
-                <li>Built a difference engine that pinpoints word-level edits, numeric changes (including ₹ amounts with digit grouping), effective dates, tightened deadlines and the readability delta.</li>
-                <li>Created a planted-edit benchmark on 31 real RBI/SEBI circulars collected with my own scrapers. It plants changed numbers and dates, "shall" → "may", and added, deleted or moved clauses, then scores the analyzer against the edit log. It exposed two alignment bugs; after I fixed them, the analyzer caught 424 of 425 planted changes on 13 unseen circulars, with 2 false alarms and no harmless edits flagged.</li>
-                <li>Constrained the LLM with strict JSON-schema prompting to Ollama (Llama 3), with implication templates (threshold tightening, deadline compression…) that keep it fully functional offline.</li>
-                <li>Automated monitoring: a scheduler polls RBI and SEBI every 12 hours and produces formal PDF compliance briefs.</li>
+                <li>Built a planted-edit benchmark on 31 real circulars collected with my own scrapers (changed numbers and dates, "shall" → "may", added, deleted and moved clauses), scored against the edit log.</li>
+                <li>The benchmark exposed two alignment bugs. After fixing them, the analyzer caught 424 of 425 planted changes on 13 unseen circulars, with 2 false alarms.</li>
+                <li>A scheduler polls the RBI and SEBI every 12 hours and produces PDF compliance briefs.</li>
               </ul>
+              <details class="more">
+                <summary class="mono">More detail</summary>
+                <ul class="highlights">
+                  <li>Clause segmentation preserves each circular's parent–child structure, and readability changes are measured alongside the content.</li>
+                  <li>The diff engine handles ₹ amounts with digit grouping and flags effective dates and tightened deadlines. No harmless edits were flagged in the benchmark.</li>
+                  <li>Implication templates (threshold tightening, deadline compression…) keep the analyzer fully functional with no LLM at all.</li>
+                </ul>
+              </details>
               <div class="tags">
                 <span>Python</span><span>Streamlit</span><span>Ollama</span><span>Llama 3</span><span>scikit-learn</span><span>RapidFuzz</span><span>ftfy</span><span>ReportLab</span><span>pytest</span>
               </div>
@@ -360,17 +386,25 @@
             <div class="project-main">
               <div class="project-meta mono"><span class="project-num">05</span><span class="badge">Academic minor project · MIT Bengaluru</span></div>
               <h3 class="project-title">CADE: Counterfactual Audit &amp; Decision Engine</h3>
-              <p class="project-sub">Did the promotion cause the sales, or would they have happened anyway?</p>
+              <p class="project-sub"><span class="label mono">Problem</span>Retailers rarely know whether a promotion caused the sales, or whether they would have happened anyway.</p>
               <p class="project-text">
-                BI dashboards report what happened. CADE audits historical promotional decisions across 1,115 Rossmann stores and 2.5 years of daily data
-                to estimate what each promotion actually changed, then scores how reliable each store's promotional behaviour is.
+                <span class="label mono">What I built</span>An S-learner causal audit over 2.5 years of daily Rossmann data. XGBoost uses the promotion as a
+                treatment feature and re-scores each of 376,875 promotion decisions with the promotion flipped. A 0–100 Assumption Deviation
+                Index then rates every store.
               </p>
               <ul class="highlights">
-                <li>Built an S-learner causal audit: XGBoost with Promo as a treatment feature. For each of 376,875 recorded promotion decisions it flips Promo, re-scores, and compares the counterfactual effect with the observed change.</li>
-                <li>Reached 10.78% MAPE on a held-out 6-month test, beating a linear baseline (13.00%). Traced the first model's 15.57% error to Sundays and fixed it with store-level history features, a 31% error reduction.</li>
-                <li>Designed the Assumption Deviation Index, a 0–100 reliability score combining deviation magnitude, consistency, sample confidence and direction. Calibrated it with percentile clipping so it separates stores into actionable tiers instead of rating nearly all of them reliable.</li>
-                <li>Built in leakage-safe validation (time-ordered splits, shifted lag features), grid search with early stopping, SHAP explainability and 50 tests, plus a rule-based decision engine and a query box that answers store and date questions from the cached audit.</li>
+                <li>Reached 10.78% MAPE on a held-out 6-month test, against 13.00% for a linear baseline. Traced the first model's 15.57% error to Sundays and fixed it with store-level history features.</li>
+                <li>Calibrated the index with percentile clipping so stores split into actionable tiers (544 / 445 / 126) instead of nearly all rating as reliable.</li>
+                <li>Used leakage-safe validation (time-ordered splits, shifted lags), SHAP explanations, 50 tests and a query box over the cached audit.</li>
               </ul>
+              <details class="more">
+                <summary class="mono">More detail</summary>
+                <ul class="highlights">
+                  <li>The audit covers 1,115 stores and compares each counterfactual effect with the observed change in sales.</li>
+                  <li>The index combines deviation magnitude, consistency, sample confidence and direction. The Sunday fix was a 31% error reduction.</li>
+                  <li>Grid search with early stopping, plus a rule-based decision engine that turns each store's score into operational guidance.</li>
+                </ul>
+              </details>
               <div class="tags">
                 <span>Python</span><span>XGBoost</span><span>SHAP</span><span>pandas</span><span>scikit-learn</span><span>Streamlit</span><span>Plotly</span><span>pytest</span>
               </div>
@@ -392,7 +426,7 @@
               <div class="metrics">
                 <div><strong>10.78%</strong><span>test error (MAPE), baseline 13.00%</span></div>
                 <div><strong>376,875</strong><span>promotion decisions audited</span></div>
-                <div><strong>50</strong><span>automated tests</span></div>
+                <div><strong>126</strong><span>stores flagged unreliable</span></div>
               </div>
             </aside>
           </article>
@@ -402,22 +436,29 @@
             <div class="project-main">
               <div class="project-meta mono"><span class="project-num">06</span><span class="badge">Traffic simulation · Sim-to-real</span></div>
               <h3 class="project-title">GLOSA Simulation</h3>
-              <p class="project-sub">Speed advice at traffic lights, taken from simulation to real recorded traffic</p>
+              <p class="project-sub"><span class="label mono">Problem</span>Can speed advice get drivers to each traffic light on green, and does that survive real traffic?</p>
               <p class="project-text">
-                GLOSA (Green Light Optimal Speed Advisory) tells a driver which speed to hold so the next lights are green on arrival.
-                I built the full advisory stack (robust speed bands, a re-planning planner, signal forecasts, a queue model and signal-aware routing),
-                proved it in SUMO, then validated it on 662 real recorded trips on Lankershim Blvd, Los Angeles, using the signal timing the city recorded that morning.
+                <span class="label mono">What I built</span>A full advisory stack (robust speed bands, a re-planning planner, signal forecasts, a queue model and
+                signal-aware routing), evaluated in SUMO and then in a ghost-car replay of 662 recorded NGSIM trips on Lankershim Blvd,
+                using the city's recorded signal timing.
               </p>
               <ul class="highlights">
-                <li><strong>Simulation:</strong> over 255 paired trips per setting (5 seeds × 51 departures), the advice cut stops 85% on fixed-time signals (1.89 → 0.28 per trip) and 91% on actuated ones, using 3.4% less fuel for only 16 s of extra travel time.</li>
-                <li><strong>Queue model:</strong> added a queue model that raised zero-stop trips from 18% to 73% and eliminated broken green-light promises (0.78 per trip → 0).</li>
-                <li><strong>Signal forecasting:</strong> predicted the start of green 60 s ahead with a mean error of 1.06 s by conditioning on cross-street demand, over 20× more accurate than the published timing plan (22.6 s).</li>
-                <li><strong>Timing from ordinary cars:</strong> recovered fixed-time signal plans to within 0.2 s from just 5% of cars reporting position for an hour. Advice built on them matched advice from the true plan.</li>
-                <li><strong>Energy and routing:</strong> showed the advice saves an electric car 20% of its battery use (4% of fuel for a petrol car), and that signal-aware routing captures about two thirds of a perfect-knowledge oracle's gain.</li>
-                <li><strong>Real-world validation:</strong> built a ghost-car replay of 662 recorded NGSIM trips, gated on realism before any test (simulated drivers within 0.04 stops per trip of real ones). It surfaced a sim-to-real gap on dense rush-hour platoons and showed that real drivers brake half as hard as the planner assumed (1.52 vs 3.0 m/s²).</li>
-                <li><strong>Diagnosis and fix:</strong> isolated the cause across ten planner variants (over-cautious margins and platoon-blind arrival estimates), then confirmed the fix in a single pre-registered test on 264 held-out trips: 21% fewer stops and 8.2 s faster per trip than the original planner, bringing it level with unadvised drivers on a corridor where only 37% of stops are the kind speed advice can avoid.</li>
-                <li><strong>Engineering:</strong> 23 architecture decision records, a reproducibility manifest (commit, seeds, config) for every result, 147 automated tests, and a Streamlit dashboard with a 3D trip replay.</li>
+                <li>In SUMO, over 255 paired trips per setting, cut stops 85% on fixed-time signals and 91% on actuated ones, for 16 s more travel time and 3.4% less fuel.</li>
+                <li>Forecast the start of green 60 s ahead with a mean error of 1.06 s by conditioning on cross-street demand, against 22.6 s from the published plan.</li>
+                <li>The real replay exposed a sim-to-real gap. Isolated the cause across ten planner variants (over-cautious margins, platoon-blind arrival estimates) and confirmed the fix in a pre-registered test on 264 held-out trips: 21% fewer stops than the original planner.</li>
               </ul>
+              <details class="more">
+                <summary class="mono">More detail</summary>
+                <ul class="highlights">
+                  <li><strong>Simulation:</strong> 5 seeds × 51 departures per setting; on fixed-time signals stops fell from 1.89 to 0.28 per trip.</li>
+                  <li><strong>Queue model:</strong> raised zero-stop trips from 18% to 73% and eliminated broken green-light promises (0.78 per trip → 0).</li>
+                  <li><strong>Timing from ordinary cars:</strong> recovered fixed-time signal plans to within 0.2 s from just 5% of cars reporting position for an hour. Advice built on them matched advice from the true plan.</li>
+                  <li><strong>Energy and routing:</strong> the advice saves an electric car 20% of its battery use (4% of fuel for a petrol car), and signal-aware routing captures about two thirds of a perfect-knowledge oracle's gain.</li>
+                  <li><strong>Realism gate:</strong> the replay was gated on realism before any test (simulated drivers within 0.04 stops per trip of real ones). It showed that real drivers brake half as hard as the planner assumed (1.52 vs 3.0 m/s²).</li>
+                  <li><strong>The fix:</strong> also 8.2 s faster per trip than the original planner, bringing it level with unadvised drivers on a corridor where only 37% of stops are the kind speed advice can avoid.</li>
+                  <li><strong>Engineering:</strong> 23 architecture decision records, a reproducibility manifest (commit, seeds, config) for every result, 147 automated tests, and a Streamlit dashboard with a 3D trip replay.</li>
+                </ul>
+              </details>
               <div class="tags">
                 <span>Python</span><span>SUMO / TraCI</span><span>NGSIM</span><span>NumPy</span><span>pandas</span><span>Streamlit</span><span>Plotly</span><span>pytest</span>
               </div>
@@ -442,21 +483,27 @@
           <!-- Project 7 -->
           <article class="project reveal" data-tags="llm data">
             <div class="project-main">
-              <div class="project-meta mono"><span class="project-num">07</span><span class="badge">Chaos engineering · Bosch hackathon</span></div>
+              <div class="project-meta mono"><span class="project-num">07</span><span class="badge">Chaos engineering · AI agents</span></div>
               <h3 class="project-title">Resilience Testing Lab</h3>
-              <p class="project-sub">When a dependency fails, what breaks for users, and can an agent fix it without being told?</p>
+              <p class="project-sub"><span class="label mono">Problem</span>When a dependency fails, what breaks for users, and can an agent fix it without being told what went wrong?</p>
               <p class="project-text">
-                The lab runs Paperless-ngx in an isolated Docker Compose sandbox with PostgreSQL and Valkey, and sends it a fixed synthetic workload.
-                It injects one bounded, reversible fault at a time and measures the effect on five user workflows: whether users can still open, list and upload documents,
-                not just whether the container survives.
+                <span class="label mono">What I built</span>A chaos-engineering lab that runs Paperless-ngx with PostgreSQL and Valkey in an isolated Docker Compose
+                sandbox. It injects one bounded, reversible fault at a time (8 fault types, including tc netem) and measures five user workflows,
+                behind policy approval, human confirmation, a watchdog and automatic rollback.
               </p>
               <ul class="highlights">
-                <li>Designed safety-first chaos engineering: a policy approves each experiment, a human confirms it, a watchdog removes every fault at its deadline, and rollback is automatic. AI models propose and interpret; a fixed rule table chooses the fix.</li>
-                <li>Ran all 15 fault scenarios live (8 fault types across database, broker and web server) over 88 recorded experiments, with every injected fault removed and recovery verified. The stack scored 80.6/100 overall.</li>
-                <li>Pinpointed where users get hurt: a refused database connection fails fast (about 50 ms), but a paused, slow or lossy one holds every request for the full 5 s timeout. That points to database timeouts with fail-fast handling as the highest-value fix. The worst case was a database crash (resilience 36.7).</li>
-                <li>Built a self-healing agent that, without being told what was injected, resolved 26 of 27 incidents, detecting faults in a median 3.1 s and restoring verified normal service in 20.9 s.</li>
-                <li>Benchmarked an LLM diagnoser (Groq) against a rule-based one: both classified every incident correctly, so the lab runs at full accuracy with or without AI. 204 automated tests cover it.</li>
+                <li>Ran all 15 fault scenarios live over 88 experiments. A refused database connection fails in about 50 ms, but a paused, slow or lossy one holds each request for the full 5 s timeout, which points to fail-fast database timeouts as the top fix.</li>
+                <li>Built a LangGraph self-healing agent that, without being told what was injected, resolved 26 of 27 incidents, with a median of 3.1 s to detect and 20.9 s to verified recovery.</li>
+                <li>An LLM diagnoser (Groq) and a rule-based one both classified every incident correctly. The lab has 204 tests.</li>
               </ul>
+              <details class="more">
+                <summary class="mono">More detail</summary>
+                <ul class="highlights">
+                  <li>The workflows measure whether users can still open, list and upload documents under a fixed synthetic workload, not just whether the container survives.</li>
+                  <li>AI models propose and interpret; a fixed rule table chooses the fix. Every injected fault was removed and recovery verified.</li>
+                  <li>Faults span the database, broker and web server. The stack scored 80.6/100 overall; the worst case was a database crash (resilience 36.7).</li>
+                </ul>
+              </details>
               <div class="tags">
                 <span>Python</span><span>FastAPI</span><span>LangGraph</span><span>Docker Compose</span><span>PostgreSQL</span><span>Valkey</span><span>tc netem</span><span>SQLite</span><span>pytest</span>
               </div>
@@ -593,7 +640,7 @@
             <h3 class="tl-role">AI/ML Intern</h3>
             <div class="tl-org">Next Skills 360</div>
             <ul class="tl-bullets">
-              <li>Identified the post-course churn problem, then proposed and built Vaartham as a production feature integrated into the company's learning ecosystem.</li>
+              <li>Identified the post-course churn problem, then proposed and built a student re-engagement feed as a production feature integrated into the company's learning ecosystem.</li>
               <li>Owned the end-to-end data and AI pipeline: content ingestion, filtering, LLM classification, multilingual generation, human review and API delivery.</li>
               <li>Built operational tooling: RBAC admin portal, configurable workflows and scheduling, monitoring and cost dashboards, and a documented public API used by multiple NS360 apps.</li>
               <li>Deployed on AWS (EC2 + Bedrock). It serves hundreds of human-reviewed content cards.</li>

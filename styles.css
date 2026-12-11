@@ -140,8 +140,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .caret { color: var(--accent); animation: blink 1s steps(1) infinite; }
 @keyframes blink { 50% { opacity: 0; } }
 .hero-tagline { max-width: 520px; color: var(--text-2); font-size: 1.05rem; margin-bottom: 34px; }
-.hero-tagline.hero-lead { margin-bottom: 16px; }
-.hero-tagline.hero-ai { font-size: .95rem; }
 .hero-actions { display: flex; flex-wrap: wrap; gap: 14px; margin-bottom: 52px; }
 .hero-stats { display: flex; gap: 44px; padding-top: 28px; border-top: 1px solid var(--border); max-width: 520px; }
 .hero-stats div { display: flex; flex-direction: column; }
@@ -209,6 +207,16 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .project-title { font-family: var(--font-head); font-size: clamp(1.7rem, 3vw, 2.3rem); font-weight: 600; letter-spacing: -.03em; line-height: 1.1; }
 .project-sub { color: var(--accent); font-size: .98rem; margin: 8px 0 18px; }
 .project-text { color: var(--text-2); margin-bottom: 20px; }
+.project-sub .label, .project-text .label { display: block; margin-bottom: 4px; font-size: .66rem; letter-spacing: .12em; text-transform: uppercase; color: var(--text-dim); }
+.more { margin: -8px 0 24px; }
+.more summary { display: inline-flex; align-items: center; gap: 8px; font-size: .74rem; color: var(--accent); cursor: pointer; list-style: none; border-bottom: 1px solid transparent; transition: border-color .2s; }
+.more summary::-webkit-details-marker { display: none; }
+.more summary::before { content: "+"; display: inline-block; width: 1ch; transition: transform .25s var(--ease); }
+.more[open] summary::before { content: "−"; }
+.more summary:hover { border-bottom-color: var(--accent); }
+.more summary:focus-visible { outline: 2px solid var(--accent); outline-offset: 4px; border-radius: 2px; }
+.more .highlights { margin: 14px 0 0; }
+.more .highlights li { font-size: .9rem; }
 .highlights { display: flex; flex-direction: column; gap: 10px; margin-bottom: 24px; }
 .highlights li { position: relative; padding-left: 22px; color: var(--text-2); font-size: .94rem; }
 .highlights li::before { content: "→"; position: absolute; left: 0; color: var(--accent); font-family: var(--font-mono); font-size: .85rem; }
