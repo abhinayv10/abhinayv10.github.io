@@ -229,9 +229,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .project-link .arrow { transition: transform .25s var(--ease); }
 .project-link:hover .arrow { transform: translate(2px, -2px); }
 .project-link + .project-link { margin-left: 24px; }
-.app-cta { display: flex; align-items: center; flex-wrap: wrap; gap: 14px 24px; margin-top: 24px; }
-.app-cta .project-link { margin-top: 0; }
-.app-note { margin-top: 10px; font-size: .72rem; color: var(--text-2); }
 .app-preview { position: relative; display: block; margin-bottom: 22px; border: 1px solid var(--border-hover); border-radius: 12px; overflow: hidden; background: #111; transition: transform .3s var(--ease), border-color .3s var(--ease), box-shadow .3s var(--ease); }
 .app-preview:hover { transform: translateY(-3px); border-color: var(--accent); box-shadow: 0 18px 40px rgba(0, 0, 0, .45); }
 .app-bar { display: flex; align-items: center; gap: 6px; padding: 8px 12px; border-bottom: 1px solid var(--border); font-family: var(--font-mono); font-size: .66rem; color: var(--text-2); }
