@@ -173,7 +173,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .section-line { flex: 1; height: 1px; background: var(--border); transform: translateY(-8px); }
 
 /* About */
-.about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; margin-bottom: 72px; }
+.about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; }
 .lead { font-family: var(--font-head); font-size: clamp(1.7rem, 3.2vw, 2.5rem); font-weight: 500; line-height: 1.2; letter-spacing: -.03em; }
 .lead span { display: block; }
 .lead-1 { color: var(--text); }
@@ -182,12 +182,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 .about-body p { color: var(--text-2); font-size: 1.05rem; }
 .about-body p + p { margin-top: 18px; }
 .about-body strong { color: var(--text); font-weight: 500; }
-.pillars { display: grid; grid-template-columns: repeat(3, 1fr); gap: 18px; }
-.pillar { padding: 30px 26px; background: var(--surface); border: 1px solid var(--border); border-radius: 14px; transition: border-color .3s, transform .3s var(--ease); }
-.pillar:hover { border-color: rgba(var(--accent-rgb), .45); transform: translateY(-4px); }
-.pillar-num { font-size: .72rem; color: var(--accent); }
-.pillar h3 { font-family: var(--font-head); font-size: 1.3rem; font-weight: 600; letter-spacing: -.02em; margin: 14px 0 10px; }
-.pillar p { color: var(--text-2); font-size: .95rem; }
 
 /* Work */
 .filters { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 40px; }
@@ -334,7 +328,7 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
   .section { padding: 88px 0; }
   .section-head { margin-bottom: 44px; }
   .about-grid, .contact-grid { grid-template-columns: 1fr; gap: 32px; }
-  .pillars { grid-template-columns: 1fr; }
+
   .bento { grid-template-columns: 1fr 1fr; }
   .bento-card.wide, .bento-card.last { grid-column: span 2; }
 }
