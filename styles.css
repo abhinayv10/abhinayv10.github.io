@@ -174,8 +174,6 @@ button { font: inherit; color: inherit; background: none; border: 0; cursor: poi
 
 /* About */
 .about-grid { display: grid; grid-template-columns: .9fr 1.1fr; gap: 64px; margin-bottom: 72px; }
-.about-grid.full { grid-template-columns: 1fr; }
-.about-grid.full .about-body p { font-size: 1.15rem; }
 .lead { font-family: var(--font-head); font-size: clamp(1.7rem, 3.2vw, 2.5rem); font-weight: 500; line-height: 1.2; letter-spacing: -.03em; }
 .about-body p { color: var(--text-2); font-size: 1.05rem; }
 .about-body p + p { margin-top: 18px; }
